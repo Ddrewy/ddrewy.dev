@@ -1,0 +1,16 @@
+@import url("https://fonts.googleapis.com/css2?family=Quicksand:wght@300..700&display=swap");
+@import "tailwindcss";
+
+:root {
+  color-scheme: dark;
+}
+
+@theme inline {
+  --color-background: #3E3F29;
+  --color-navbar: #7D8D86;
+  --color-foreground: #ECDFCC;
+  --color-muteText: #BCA88D;
+  --color-accent: #D4A359;
+
+  --font-quicksand: "Quicksand", sans-serif;
+}
